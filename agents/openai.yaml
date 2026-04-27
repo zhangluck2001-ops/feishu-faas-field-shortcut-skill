@@ -1,0 +1,4 @@
+interface:
+  display_name: "飞书 FaaS 字段捷径"
+  short_description: "引导需求并开发飞书多维表格 FaaS 字段捷径"
+  default_prompt: "帮我把一个飞书多维表格字段捷径需求梳理清楚，并开发、调试、打包成可上传的 FaaS 压缩包，同时生成提交表单所需的插件名称和插件介绍。"
